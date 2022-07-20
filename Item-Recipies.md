@@ -1,1 +1,1 @@
-Here are the item recipies
+Here are the item recipes 
