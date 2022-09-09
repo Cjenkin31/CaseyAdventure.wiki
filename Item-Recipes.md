@@ -5,4 +5,9 @@
 <br>Island Finder: 5 Sunplate Blocks, 5 Clouds @ Hand</br>
 <br>Monkey Vision: 1 Sunglasses, 15 MeteoriteBars @ Anvil</br>
 <br>Shoe Gun: 6 Iron Bars, @ Anvil</br>
-<br>Starter sword(Default mod sword): 999 Dirt Blocks, @ Workbench</br>
+<br>Shoe Ammo: 1 Old Shoe @ Workbench</br>
+<br>Throwing Cards: 1 Red Dye, 1 Blue Dye, 1 Yellow Dye, 15 Silk, @ Anvil</br>
+<br>Slot Machine: 6 Iron Bars, 10 Gold Bars, @ Anvil</br>
+<br>Slot Machine Coins: 20 CopperCoins, @ Workbench<br>
+<br>5 Slot Machine Coins: 1 SilverCoin, @ Workbench<br>
+<br>500 Slot Machine Coins: 1 GoldCoin, @ Workbench<br>
